@@ -10,10 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://swishyjs.github.io/swishy/">Website</a> ·
-  <a href="https://swishyjs.github.io/swishy/docs.html">Docs</a> ·
-  <a href="https://swishyjs.github.io/swishy/compare.html">Compare</a> ·
-  <a href="https://github.com/swishyjs/swishy">Code</a>
+  <a href="https://swishyjs.github.io/swishy/docs.html"><b>Docs</b></a> ·
+  <a href="https://swishyjs.github.io/swishy/demo/"><b>Demo</b></a> ·
+  <a href="https://swishyjs.github.io/swishy/playground/"><b>Playground</b></a>
 </p>
 
 ---
@@ -22,14 +21,14 @@
 <link rel="stylesheet" href="swishy.css">
 <script src="swishy.iife.js" defer></script>
 
-<div class="swishy">
-  <img src="1.jpg" alt="…">
-  <img src="2.jpg" alt="…">
-  <img src="3.jpg" alt="…">
-</div>
+<section class="swishy" aria-label="Photos">
+  <div><img src="1.jpg" width="800" height="600" alt="…"></div>
+  <div><img data-src="2.jpg" width="800" height="600" alt="…"></div>
+  <div><img data-src="3.jpg" width="800" height="600" alt="…"></div>
+</section>
 ```
 
-That's a working slider: arrows, dots, swipe, keyboard and loop, with no CSS or JS of your own.
+That's a working slider: arrows, dots, swipe, keyboard, loop and lazy images, with no JavaScript of your own. Slides per view, gap and peek are CSS variables; Focus, Fade and autoplay are one attribute each.
 
 - **Fast:** native scrolling, no layout shift, and images that aren't on screen don't download.
 - **Small:** no dependencies, so nothing else ships with it.
